@@ -1,0 +1,5 @@
+C:\Users\Ig101\Documents\Visual Studio 2013\Projects\Ignitus\AgribattleLogic\bin\Debug\AgribattleLogic.dll
+C:\Users\Ig101\Documents\Visual Studio 2013\Projects\Ignitus\AgribattleLogic\bin\Debug\AgribattleLogic.pdb
+C:\Users\Ig101\Documents\Visual Studio 2013\Projects\Ignitus\AgribattleLogic\obj\Debug\AgribattleLogic.csprojResolveAssemblyReference.cache
+C:\Users\Ig101\Documents\Visual Studio 2013\Projects\Ignitus\AgribattleLogic\obj\Debug\AgribattleLogic.dll
+C:\Users\Ig101\Documents\Visual Studio 2013\Projects\Ignitus\AgribattleLogic\obj\Debug\AgribattleLogic.pdb

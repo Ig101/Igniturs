@@ -1,0 +1,75 @@
+c:\users\ig101\documents\visual studio 2013\Projects\IgnitusProducts\IgnitusProducts\bin\Debug\IgnitusProducts.dll
+c:\users\ig101\documents\visual studio 2013\Projects\IgnitusProducts\IgnitusProducts\bin\Debug\IgnitusProducts.pdb
+c:\users\ig101\documents\visual studio 2013\Projects\IgnitusProducts\IgnitusProducts\bin\Debug\MonoGame.Framework.dll
+c:\users\ig101\documents\visual studio 2013\Projects\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.MediaFoundation.dll
+c:\users\ig101\documents\visual studio 2013\Projects\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.dll
+c:\users\ig101\documents\visual studio 2013\Projects\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.XAudio2.dll
+c:\users\ig101\documents\visual studio 2013\Projects\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.DXGI.dll
+c:\users\ig101\documents\visual studio 2013\Projects\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.Direct3D11.dll
+c:\users\ig101\documents\visual studio 2013\Projects\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.Direct2D1.dll
+c:\users\ig101\documents\visual studio 2013\Projects\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.XInput.dll
+c:\users\ig101\documents\visual studio 2013\Projects\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.RawInput.dll
+c:\users\ig101\documents\visual studio 2013\Projects\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.Direct3D9.dll
+c:\users\ig101\documents\visual studio 2013\Projects\IgnitusProducts\IgnitusProducts\bin\Debug\MonoGame.Framework.xml
+c:\users\ig101\documents\visual studio 2013\Projects\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.MediaFoundation.xml
+c:\users\ig101\documents\visual studio 2013\Projects\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.xml
+c:\users\ig101\documents\visual studio 2013\Projects\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.XAudio2.xml
+c:\users\ig101\documents\visual studio 2013\Projects\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.DXGI.xml
+c:\users\ig101\documents\visual studio 2013\Projects\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.Direct3D11.xml
+c:\users\ig101\documents\visual studio 2013\Projects\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.Direct2D1.xml
+c:\users\ig101\documents\visual studio 2013\Projects\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.XInput.xml
+c:\users\ig101\documents\visual studio 2013\Projects\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.RawInput.xml
+c:\users\ig101\documents\visual studio 2013\Projects\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.Direct3D9.xml
+c:\users\ig101\documents\visual studio 2013\Projects\IgnitusProducts\IgnitusProducts\obj\Debug\Ignitus.csprojResolveAssemblyReference.cache
+c:\users\ig101\documents\visual studio 2013\Projects\IgnitusProducts\IgnitusProducts\obj\Debug\IgnitusProducts.dll
+c:\users\ig101\documents\visual studio 2013\Projects\IgnitusProducts\IgnitusProducts\obj\Debug\IgnitusProducts.pdb
+C:\Users\Ig101\Documents\IgnitusProducts\IgnitusProducts\bin\Debug\IgnitusProducts.dll
+C:\Users\Ig101\Documents\IgnitusProducts\IgnitusProducts\bin\Debug\IgnitusProducts.pdb
+C:\Users\Ig101\Documents\IgnitusProducts\IgnitusProducts\bin\Debug\MonoGame.Framework.dll
+C:\Users\Ig101\Documents\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.MediaFoundation.dll
+C:\Users\Ig101\Documents\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.dll
+C:\Users\Ig101\Documents\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.XAudio2.dll
+C:\Users\Ig101\Documents\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.DXGI.dll
+C:\Users\Ig101\Documents\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.Direct3D11.dll
+C:\Users\Ig101\Documents\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.Direct2D1.dll
+C:\Users\Ig101\Documents\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.XInput.dll
+C:\Users\Ig101\Documents\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.RawInput.dll
+C:\Users\Ig101\Documents\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.Direct3D9.dll
+C:\Users\Ig101\Documents\IgnitusProducts\IgnitusProducts\bin\Debug\MonoGame.Framework.xml
+C:\Users\Ig101\Documents\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.MediaFoundation.xml
+C:\Users\Ig101\Documents\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.xml
+C:\Users\Ig101\Documents\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.XAudio2.xml
+C:\Users\Ig101\Documents\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.DXGI.xml
+C:\Users\Ig101\Documents\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.Direct3D11.xml
+C:\Users\Ig101\Documents\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.Direct2D1.xml
+C:\Users\Ig101\Documents\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.XInput.xml
+C:\Users\Ig101\Documents\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.RawInput.xml
+C:\Users\Ig101\Documents\IgnitusProducts\IgnitusProducts\bin\Debug\SharpDX.Direct3D9.xml
+C:\Users\Ig101\Documents\IgnitusProducts\IgnitusProducts\obj\Debug\Ignitus.csprojResolveAssemblyReference.cache
+C:\Users\Ig101\Documents\IgnitusProducts\IgnitusProducts\obj\Debug\IgnitusProducts.dll
+C:\Users\Ig101\Documents\IgnitusProducts\IgnitusProducts\obj\Debug\IgnitusProducts.pdb
+C:\Users\Ig101\Documents\Visual Studio 2013\Projects\Ignitus\IgnitusProducts\bin\Debug\MonoGame.Framework.dll
+C:\Users\Ig101\Documents\Visual Studio 2013\Projects\Ignitus\IgnitusProducts\bin\Debug\SharpDX.MediaFoundation.dll
+C:\Users\Ig101\Documents\Visual Studio 2013\Projects\Ignitus\IgnitusProducts\bin\Debug\SharpDX.dll
+C:\Users\Ig101\Documents\Visual Studio 2013\Projects\Ignitus\IgnitusProducts\bin\Debug\SharpDX.XAudio2.dll
+C:\Users\Ig101\Documents\Visual Studio 2013\Projects\Ignitus\IgnitusProducts\bin\Debug\SharpDX.DXGI.dll
+C:\Users\Ig101\Documents\Visual Studio 2013\Projects\Ignitus\IgnitusProducts\bin\Debug\SharpDX.Direct3D11.dll
+C:\Users\Ig101\Documents\Visual Studio 2013\Projects\Ignitus\IgnitusProducts\bin\Debug\SharpDX.Direct2D1.dll
+C:\Users\Ig101\Documents\Visual Studio 2013\Projects\Ignitus\IgnitusProducts\bin\Debug\SharpDX.XInput.dll
+C:\Users\Ig101\Documents\Visual Studio 2013\Projects\Ignitus\IgnitusProducts\bin\Debug\SharpDX.RawInput.dll
+C:\Users\Ig101\Documents\Visual Studio 2013\Projects\Ignitus\IgnitusProducts\bin\Debug\SharpDX.Direct3D9.dll
+C:\Users\Ig101\Documents\Visual Studio 2013\Projects\Ignitus\IgnitusProducts\bin\Debug\MonoGame.Framework.xml
+C:\Users\Ig101\Documents\Visual Studio 2013\Projects\Ignitus\IgnitusProducts\bin\Debug\SharpDX.MediaFoundation.xml
+C:\Users\Ig101\Documents\Visual Studio 2013\Projects\Ignitus\IgnitusProducts\bin\Debug\SharpDX.xml
+C:\Users\Ig101\Documents\Visual Studio 2013\Projects\Ignitus\IgnitusProducts\bin\Debug\SharpDX.XAudio2.xml
+C:\Users\Ig101\Documents\Visual Studio 2013\Projects\Ignitus\IgnitusProducts\bin\Debug\SharpDX.DXGI.xml
+C:\Users\Ig101\Documents\Visual Studio 2013\Projects\Ignitus\IgnitusProducts\bin\Debug\SharpDX.Direct3D11.xml
+C:\Users\Ig101\Documents\Visual Studio 2013\Projects\Ignitus\IgnitusProducts\bin\Debug\SharpDX.Direct2D1.xml
+C:\Users\Ig101\Documents\Visual Studio 2013\Projects\Ignitus\IgnitusProducts\bin\Debug\SharpDX.XInput.xml
+C:\Users\Ig101\Documents\Visual Studio 2013\Projects\Ignitus\IgnitusProducts\bin\Debug\SharpDX.RawInput.xml
+C:\Users\Ig101\Documents\Visual Studio 2013\Projects\Ignitus\IgnitusProducts\bin\Debug\SharpDX.Direct3D9.xml
+C:\Users\Ig101\Documents\Visual Studio 2013\Projects\Ignitus\IgnitusProducts\obj\Debug\Ignitus.csprojResolveAssemblyReference.cache
+C:\Users\Ig101\Documents\Visual Studio 2013\Projects\Ignitus\IgnitusProducts\bin\Debug\Ignitus.dll
+C:\Users\Ig101\Documents\Visual Studio 2013\Projects\Ignitus\IgnitusProducts\bin\Debug\Ignitus.pdb
+C:\Users\Ig101\Documents\Visual Studio 2013\Projects\Ignitus\IgnitusProducts\obj\Debug\Ignitus.dll
+C:\Users\Ig101\Documents\Visual Studio 2013\Projects\Ignitus\IgnitusProducts\obj\Debug\Ignitus.pdb

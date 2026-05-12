@@ -1,0 +1,12 @@
+C:\Users\Ig101\Documents\TGTPI\The game that plays itself cells\Latron Ars\ConsoleApplication1\bin\Debug\ConsoleApplication1.exe.config
+C:\Users\Ig101\Documents\TGTPI\The game that plays itself cells\Latron Ars\ConsoleApplication1\bin\Debug\ConsoleApplication1.exe
+C:\Users\Ig101\Documents\TGTPI\The game that plays itself cells\Latron Ars\ConsoleApplication1\bin\Debug\ConsoleApplication1.pdb
+C:\Users\Ig101\Documents\TGTPI\The game that plays itself cells\Latron Ars\ConsoleApplication1\obj\Debug\ConsoleApplication1.csprojResolveAssemblyReference.cache
+C:\Users\Ig101\Documents\TGTPI\The game that plays itself cells\Latron Ars\ConsoleApplication1\obj\Debug\ConsoleApplication1.exe
+C:\Users\Ig101\Documents\TGTPI\The game that plays itself cells\Latron Ars\ConsoleApplication1\obj\Debug\ConsoleApplication1.pdb
+C:\Users\Ig101\Documents\TGTPI rebirth\The game that plays itself cells\Latron Ars\ConsoleApplication1\bin\Debug\ConsoleApplication1.exe.config
+C:\Users\Ig101\Documents\TGTPI rebirth\The game that plays itself cells\Latron Ars\ConsoleApplication1\obj\Debug\ConsoleApplication1.exe
+C:\Users\Ig101\Documents\TGTPI rebirth\The game that plays itself cells\Latron Ars\ConsoleApplication1\obj\Debug\ConsoleApplication1.pdb
+C:\Users\Ig101\Documents\TGTPI rebirth\The game that plays itself cells\Latron Ars\ConsoleApplication1\bin\Debug\ConsoleApplication1.exe
+C:\Users\Ig101\Documents\TGTPI rebirth\The game that plays itself cells\Latron Ars\ConsoleApplication1\bin\Debug\ConsoleApplication1.pdb
+C:\Users\Ig101\Documents\TGTPI rebirth\The game that plays itself cells\Latron Ars\ConsoleApplication1\obj\Debug\ConsoleApplication1.csprojResolveAssemblyReference.cache
